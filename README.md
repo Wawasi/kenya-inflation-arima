@@ -23,7 +23,7 @@ November 2026, 203 observations.
   "Inflation YoY" figures. Overlapping months were checked against each other.
 - Downloaded on 18th December 2026.
 
-The sample starts in 2010 because KNBS has revised the CPI basket and base period over time,
+The sample starts in 2010 because KNBS had revised the CPI basket and base period over time,
 and earlier data sits on an older basket. The published 12-month rates are treated as
 comparable across later revisions.
 
