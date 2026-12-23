@@ -1,0 +1,5 @@
+"series","test","null_hyp","statistic","p_value"
+"Level","ADF","Unit root",-4.433,0.01
+"Level","KPSS","Stationary",0.464,0.0496635403414935
+"First difference","ADF","Unit root",-4.617,0.01
+"First difference","KPSS","Stationary",0.037,0.1
