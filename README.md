@@ -17,11 +17,11 @@ forecasts for January to November 2026 against naive and exponential-smoothing b
 Monthly 12-month headline inflation (year-on-year change in the CPI), January 2010 to
 November 2026, 203 observations.
 
-- Months through [LAST CBK MONTH] come from the Central Bank of Kenya inflation rates
+- Months from January 2010 to December 2025 come from the Central Bank of Kenya inflation rates
   table (https://www.centralbank.go.ke/inflation-rates/).
 - Later months come from the Kenya National Bureau of Statistics (KNBS) monthly
   "Inflation YoY" figures. Overlapping months were checked against each other.
-- Downloaded on [DOWNLOAD DATE].
+- Downloaded on 18th December 2026.
 
 The sample starts in 2010 because KNBS has revised the CPI basket and base period over time,
 and earlier data sits on an older basket. The published 12-month rates are treated as
